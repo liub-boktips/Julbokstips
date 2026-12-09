@@ -24,8 +24,14 @@
       {
         "titel": "Mormor gråter",
         "forfattare": "Jonas Gardell",
-        "beskrivning": "En julberättelse med både värme och sorg.",
+        "beskrivning": "När julstressen blir för mycket finns bara en lösning: ställ in hela julen!",
         "lank": "https://research.ebsco.com/plink/cfda845f-5b02-3e26-9ce9-a7b7b37d6019"
+      }.
+       {
+        "titel": "Julfritt",
+        "forfattare": "John Grisham",
+        "beskrivning": "En julberättelse med både värme och sorg.",
+        "lank": "https://research.ebsco.com/plink/f22ce4b4-70d1-3ced-ab8d-889f835b6439"
       }
     ]
   },
