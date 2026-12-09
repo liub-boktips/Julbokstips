@@ -24,13 +24,13 @@
       {
         "titel": "Mormor gråter",
         "forfattare": "Jonas Gardell",
-        "beskrivning": "När julstressen blir för mycket finns bara en lösning: ställ in hela julen!",
+        "beskrivning": "En julberättelse med både värme och sorg.",
         "lank": "https://research.ebsco.com/plink/cfda845f-5b02-3e26-9ce9-a7b7b37d6019"
-      }.
-       {
+      },
+      {
         "titel": "Julfritt",
         "forfattare": "John Grisham",
-        "beskrivning": "En julberättelse med både värme och sorg.",
+        "beskrivning": "När julstressen blir för mycket finns bara en lösning: ställ in hela julen!",
         "lank": "https://research.ebsco.com/plink/f22ce4b4-70d1-3ced-ab8d-889f835b6439"
       }
     ]
@@ -68,103 +68,4 @@
   {
     "humor": "Frusen",
     "emoji": "❄️",
-    "bocker": [
-      {
-        "titel": "Legenden om julrosorna",
-        "forfattare": "Selma Lagerlöf",
-        "beskrivning": "En vintrig legend med ett oväntat ljus.",
-        "lank": "https://research.ebsco.com/plink/8b9f52b2-3e46-3c79-b8e7-90a229f0f588"
-      },
-      {
-        "titel": "Tomten",
-        "forfattare": "Viktor Rydberg",
-        "beskrivning": "En stilla vinternatt och en fundersam tomte.",
-        "lank": "https://research.ebsco.com/plink/023b9ec4-f40b-3c6a-b80e-d7d3008fbfee"
-      },
-      {
-        "titel": "Den lilla flickan med svavelstickorna",
-        "forfattare": "H.C. Andersen",
-        "beskrivning": "En gripande berättelse i vinterkylan.",
-        "lank": "https://research.ebsco.com/plink/1024bac0-5f68-37e2-837b-371803d28aa9"
-      }
-    ]
-  },
-  {
-    "humor": "Förvirrad",
-    "emoji": "🎄",
-    "bocker": [
-      {
-        "titel": "Julen kommer till Mumindalen",
-        "forfattare": "Tove Jansson",
-        "beskrivning": "Mumintrollen försöker förstå vad julen egentligen är.",
-        "lank": "https://research.ebsco.com/plink/4420a362-e5fc-3bb3-8337-ee41ae909e87"
-      },
-      {
-        "titel": "Nötknäpparen",
-        "forfattare": "E.T.A. Hoffmann",
-        "beskrivning": "En julnatt där dröm och verklighet blandas.",
-        "lank": "https://research.ebsco.com/plink/86248f89-1257-357c-af16-ec02495f64dc"
-      },
-      {
-        "titel": "En julsaga",
-        "forfattare": "Charles Dickens",
-        "beskrivning": "En oväntad natt som förändrar allt.",
-        "lank": "https://research.ebsco.com/plink/3cbbe1b0-e8dc-344c-9b99-5eef10e4046c"
-      }
-    ]
-  },
-  {
-    "humor": "Upprorisk",
-    "emoji": "🧑‍🎄",
-    "bocker": [
-      {
-        "titel": "Jul-tavla",
-        "forfattare": "Moa Martinson",
-        "beskrivning": "En julberättelse med en annan blick på traditionerna.",
-        "lank": "https://research.ebsco.com/plink/0d5a88fc-8d30-3017-883b-eb4d7ae899c4"
-      },
-      {
-        "titel": "En femma, på julafton!",
-        "forfattare": "August Strindberg",
-        "beskrivning": "En jul med sociala skavanker.",
-        "lank": "https://research.ebsco.com/plink/0d5a88fc-8d30-3017-883b-eb4d7ae899c4"
-      },
-      {
-        "titel": "Sagan om Karl-Bertil Jonssons julafton",
-        "forfattare": "Tage Danielsson",
-        "beskrivning": "Om att göra något oväntat med julklapparna.",
-        "lank": "https://research.ebsco.com/plink/04d14b10-4342-34f1-981d-0379d68e33b9"
-      },
-      {
-        "titel": "Pippi räddar julen",
-        "forfattare": "Astrid Lindgren",
-        "beskrivning": "Pippi gör julen på sitt eget sätt.",
-        "lank": "https://research.ebsco.com/plink/0df31a9e-23fa-3aee-b46e-e8b8d65fef68"
-      }
-    ]
-  },
-  {
-    "humor": "Vemodig",
-    "emoji": "🌟",
-    "bocker": [
-      {
-        "titel": "Juloratoriet",
-        "forfattare": "Göran Tunström",
-        "beskrivning": "En roman om sorg, minnen och livets fortsättning.",
-        "lank": "https://research.ebsco.com/plink/148ad126-271a-3c17-b585-19c2e93f08f5"
-      },
-      {
-        "titel": "Den lilla flickan med svavelstickorna",
-        "forfattare": "H.C. Andersen",
-        "beskrivning": "En kort och hjärtskärande vinterberättelse.",
-        "lank": "https://research.ebsco.com/plink/1024bac0-5f68-37e2-837b-371803d28aa9"
-      },
-      {
-        "titel": "Julrevy i Jonsered och andra berättelser",
-        "forfattare": "Klas Östergren",
-        "beskrivning": "Berättelser med plats för eftertanke.",
-        "lank": "https://research.ebsco.com/plink/d5218409-483b-3b3f-9cd2-29b27fe5e5e7"
-      }
-    ]
-  }
-]
+    "bocker":
