@@ -33,7 +33,7 @@ async function init(){
    const icon=document.createElement('span');icon.setAttribute('aria-hidden','true');
    if(g.humor==='Upprorisk'){
     const santa=document.createElement('img');santa.src=SANTA_IMAGE;santa.alt='';
-    santa.style.cssText='width:1.7rem;height:1.7rem;object-fit:contain;display:block;margin-bottom:5px';icon.appendChild(santa);
+    santa.style.cssText='width:2.4rem;height:2.4rem;object-fit:contain;display:block;margin-bottom:5px';icon.appendChild(santa);
    }else{icon.textContent=g.emoji;}
    button.append(icon,document.createTextNode(g.humor));
    button.addEventListener('click',()=>showBook(i));$('moods').appendChild(button);
