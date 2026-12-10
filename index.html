@@ -11,7 +11,18 @@ function showBook(i){
  if(g.bocker.length>1&&idx===last)idx=(idx+1)%g.bocker.length;
  last=idx;
  const b=g.bocker[idx];
- $('selected').textContent=g.emoji+' '+g.humor;
+ const selected=$('selected');
+ selected.replaceChildren();
+ if(g.humor==='Upprorisk'){
+  const santa=document.createElement('img');
+  santa.src=SANTA_IMAGE;
+  santa.alt='';
+  santa.style.cssText='width:1.6rem;height:1.6rem;object-fit:contain;vertical-align:middle;margin-right:6px';
+  selected.appendChild(santa);
+ }else{
+  selected.appendChild(document.createTextNode(g.emoji+' '));
+ }
+ selected.appendChild(document.createTextNode(g.humor));
  $('title').textContent=b.titel;
  $('author').textContent=b.forfattare;
  $('description').textContent=b.beskrivning;
